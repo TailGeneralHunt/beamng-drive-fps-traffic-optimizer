@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tailgeneralhunt.github.io/beamng-drive-fps-traffic-optimizer/sitemap.xml
